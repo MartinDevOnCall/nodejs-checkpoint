@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-checkpoint",
+  "version": "1.0.0",
+  "description": "Guided Node.js exercises: console output, an HTTP server, the fs module, a third-party password generator, and nodemailer.",
+  "main": "server.js",
+  "scripts": {
+    "task1": "node hello-world.js",
+    "task2": "node server.js",
+    "task3": "node file-system.js",
+    "task4": "node password-generator.js",
+    "task5": "node email-sender.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": ["nodejs", "http", "fs", "nodemailer"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "generate-password": "^1.7.1",
+    "nodemailer": "^9.0.5"
+  }
+}
