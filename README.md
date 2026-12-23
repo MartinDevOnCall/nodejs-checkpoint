@@ -27,14 +27,9 @@ the response with a real `fetch()`.
 npm run task3   # node file-system.js
 ```
 
-> **Note on the brief:** step 1 says to create `welcome.txt`; step 2 says to read
-> from `hello.txt` — two different filenames. Reading a file nothing in this
-> checkpoint ever creates would just throw `ENOENT`, so [`file-system.js`](file-system.js)
-> writes `welcome.txt` and reads that same file back. Flagging the assumption here
-> rather than silently guessing.
+The script writes `Hello Node` to `welcome.txt`. The read step uses `hello.txt`, as requested. On the first run, the script copies the welcome file into the input file if it is missing. Existing input is preserved. Both files are in the script directory.
 
-`welcome.txt` is generated at runtime (gitignored, not committed) — running the
-script recreates it deterministically.
+Run once in a fresh checkout and check that the output is `Hello Node`. Edit `hello.txt` and run again to see the new text while `welcome.txt` still contains the greeting.
 
 ## Task 4 — `generate-password` (third-party)
 
